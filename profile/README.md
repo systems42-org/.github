@@ -38,16 +38,17 @@ system development. It builds on the field-proven discipline of
 | <img src="https://systems42.org/assets/img/loops/inspect-loop.svg?v=2" width="64" alt=""> | **Inspect** | AI checks the specification against rules, constraints, and guardrails, and updates the backlog with its findings. |
 | <img src="https://systems42.org/assets/img/loops/resolve-loop.svg?v=2" width="64" alt=""> | **Resolve** | Humans pick an open issue, discuss it with AI, and decide it. AI writes the decision back into the specification. |
 
-## One specification, 18 areas
+## One spec, seventeen sections
 
-| req42 | arc42 | Shared |
+| req42 | arc42 | Common |
 |---|---|---|
-| Vision & Goals | Solution Strategy | Quality Requirements |
-| Resources & Staff | Building Block View | Constraints |
-| Functional Requirements | Deployment View | Scope & Context |
-| Supporting Models | Runtime View | Stakeholders |
-| Team Structure | Crosscutting Concepts | Domain Terms |
-| Roadmap | Architecture Decisions | Risks & Assumptions |
+| Vision & Goals | Solution Strategy | Scope & Context |
+| Functional Requirements | Building Block View | Quality Requirements |
+| Supporting Models | Deployment View | Constraints |
+| Resources & Team(s) | Runtime View | Stakeholders |
+| Roadmap | Crosscutting Concepts | Domain Terms |
+| | | Decisions |
+| | | Risks & Assumptions |
 
 ## Status
 
