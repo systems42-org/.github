@@ -53,7 +53,7 @@ system development. It builds on the field-proven discipline of
 ## Status
 
 - **Public release:** planned for early 2027
-- **First training:** January 26–28, 2027 — see [systems42.org/training](https://systems42.org/training/)
+- **First training:** January 28–29, 2027 in Vienna (in German), then online on February 2–3, 2027 (in English). See [systems42.org/training](https://systems42.org/training/)
 
 ## The 42 family
 
