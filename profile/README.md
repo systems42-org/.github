@@ -36,23 +36,24 @@ system development. It builds on the field-proven discipline of
 |---|---|---|
 | <img src="https://systems42.org/assets/img/loops/capture-loop.svg?v=2" width="64" alt=""> | **Capture** | Humans provide raw input. AI converts it to Markdown, organizes it into spec sections, cross-links it, and flags inconsistencies. |
 | <img src="https://systems42.org/assets/img/loops/inspect-loop.svg?v=2" width="64" alt=""> | **Inspect** | AI checks the specification against rules, constraints, and guardrails, and updates the backlog with its findings. |
-| <img src="https://systems42.org/assets/img/loops/clarify-loop.svg?v=2" width="64" alt=""> | **Clarify** | Humans pick a topic, discuss it with AI, and write the outcome back into the specification. |
+| <img src="https://systems42.org/assets/img/loops/resolve-loop.svg?v=2" width="64" alt=""> | **Resolve** | Humans pick an open issue, discuss it with AI, and decide it. AI writes the decision back into the specification. |
 
-## One specification, 18 areas
+## One spec, seventeen sections
 
-| req42 | arc42 | Shared |
+| req42 | arc42 | Common |
 |---|---|---|
-| Vision & Goals | Solution Strategy | Quality Requirements |
-| Resources & Staff | Building Block View | Constraints |
-| Functional Requirements | Deployment View | Scope & Context |
-| Supporting Models | Runtime View | Stakeholders |
-| Team Structure | Crosscutting Concepts | Domain Terms |
-| Roadmap | Architecture Decisions | Risks & Assumptions |
+| Vision & Goals | Solution Strategy | Scope & Context |
+| Functional Requirements | Building Block View | Quality Requirements |
+| Supporting Models | Deployment View | Constraints |
+| Resources & Team(s) | Runtime View | Stakeholders |
+| Roadmap | Crosscutting Concepts | Domain Terms |
+| | | Decisions |
+| | | Risks & Assumptions |
 
 ## Status
 
 - **Public release:** planned for early 2027
-- **First training:** January 26–28, 2027 — see [systems42.org/training](https://systems42.org/training/)
+- **First training:** January 28–29, 2027 in Vienna (in German), then online on February 2–3, 2027 (in English). See [systems42.org/training](https://systems42.org/training/)
 
 ## The 42 family
 
