@@ -19,6 +19,13 @@
   <a href="https://systems42.org/examples/">Examples</a>
 </p>
 
+<p align="center">
+  <strong>Try it:</strong>
+  <a href="https://github.com/systems42-org/systems42#install">Starter Kit v0.8</a> ·
+  <a href="https://dashboard.systems42.org/demo/">Dashboard demo</a> ·
+  <a href="https://github.com/systems42-org/shop-example">Example spec</a>
+</p>
+
 ---
 
 ## Vision
@@ -52,7 +59,8 @@ system development. It builds on the field-proven discipline of
 
 ## Status
 
-- **Public release:** planned for early 2027
+- **Starter Kit:** v0.8 available now. [Install it](https://github.com/systems42-org/systems42#install) from the [systems42 repository](https://github.com/systems42-org/systems42).
+- **Stable release (1.0):** planned for early 2027
 - **First training:** January 28–29, 2027 in Vienna (in German), then online on February 2–3, 2027 (in English). See [systems42.org/training](https://systems42.org/training/)
 
 ## The 42 family
