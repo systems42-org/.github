@@ -28,6 +28,17 @@
 
 ---
 
+## Why systems42
+
+Requirements and architecture documents go stale as soon as building starts. With AI coding agents, code changes faster than anyone updates the docs, and the agents work without a current picture of what to build and why.
+
+- **One spec, seventeen sections**, built on req42 and arc42
+- **Plain Markdown in your Git repo**, reviewed like code
+- **Agent skills for three loops**: Capture raw input, Inspect the spec, Resolve open issues
+- **Humans decide, AI executes**: strategic choices stay with the team
+- **A dashboard** to browse vision, requirements, architecture and open issues ([live demo](https://dashboard.systems42.org/demo/))
+- **Open source**: code under MIT, method under CC BY-SA 4.0
+
 ## Vision
 
 systems42 combines pragmatic engineering templates with AI-powered execution for
